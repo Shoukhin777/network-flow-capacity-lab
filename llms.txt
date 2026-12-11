@@ -1,0 +1,28 @@
+# Network Flow Capacity Lab
+
+> Compute theoretical maximum flow and minimum-cut bottlenecks in a directed capacity graph.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Nodes, directed links, capacities and source/destination
+- Outputs: Maximum flow, per-link flow and minimum cut
+- Example: `python tool.py input.json`
+- Limitations: Abstract model, not real throughput measurement or routing configuration.
+- Topics: networking, maximum-flow, graph-algorithms, capacity-planning, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
